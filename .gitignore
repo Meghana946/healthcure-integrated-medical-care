@@ -21,3 +21,6 @@ dist-ssr
 *.sln
 *.sw?
 .env
+ml/venv/
+__pycache__/
+*.pyc
